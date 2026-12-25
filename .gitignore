@@ -1,51 +1,39 @@
-# Environment
+# dependencias
+node_modules/
+.pnp
+.pnp.*
+
+# next.js
+.next/
+out/
+build/
+
+# producción / cachés
+*.tsbuildinfo
+next-env.d.ts
+
+# entorno y secretos
 .env
-.env.local
-.env.production
+.env*.local
+!.env.example
+
+# datos locales
+pgdata/
+tordata/
+faro.db
+faro.db-journal
+.venv/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
 
 # Python
 __pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-build/
-*.egg-info/
-venv/
-env/
+*.pyc
 
-# IDE
-.vscode/
-.idea/
-*.swp
-*~
-
-# OS
+# SO
 .DS_Store
 Thumbs.db
-
-# Logs
-*.log
-logs/
-
-# Database
-*.db
-*.sqlite3
-
-# Tor data
-/var/lib/tor/
-*.onion
-hidden_service/
-
-# Meilisearch
-meili_data/
-
-# PostgreSQL
-pg_data/
-
-# Node / Next
-node_modules/
-.next/
-
-# Netlify
-.netlify/
